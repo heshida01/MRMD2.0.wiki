@@ -45,19 +45,19 @@ Welcome to the MRMD2.0 wiki!
 [2018-09-17 21:45:12,776]: length=13 accuarcy=0.7436 f1=0.7418  
 [2018-09-17 21:45:45,475]: length=16 accuarcy=0.7538 f1=0.7520  
 [2018-09-17 21:46:17,792]: length=17 accuarcy=0.7610 f1=0.7594  
-[2018-09-17 21:46:17,792]: ----------
-[2018-09-17 21:46:17,792]: the max acc = 0.7610
-[2018-09-17 21:46:17,793]: ['attribute14' 'attribute7' 'attribute19' 'attribute18' 'attribute17'
- 'attribute9' 'attribute1' 'attribute10' 'attribute2' 'attribute16'
- 'attribute20' 'attribute8' 'attribute13' 'attribute5' 'attribute3'
- 'attribute15' 'attribute4'],length = 17  
-[2018-09-17 21:46:17,793]: -----------   
-[2018-09-17 21:46:31,786]: ***confusion matrix***    
-[2018-09-17 21:46:31,787]:                      pos_class      neg_class        
+[2018-09-17 21:46:17,792]: ----------  
+[2018-09-17 21:46:17,792]: the max acc = 0.7610  
+[2018-09-17 21:46:17,793]: ['attribute14' 'attribute7' 'attribute19' 'attribute18' 'attribute17'  
+ 'attribute9' 'attribute1' 'attribute10' 'attribute2' 'attribute16'  
+ 'attribute20' 'attribute8' 'attribute13' 'attribute5' 'attribute3'  
+ 'attribute15' 'attribute4'],length = 17    
+[2018-09-17 21:46:17,793]: -----------     
+[2018-09-17 21:46:31,786]: ***confusion matrix***      
+[2018-09-17 21:46:31,787]:                      pos_class      neg_class          
 [2018-09-17 21:46:31,787]: pos_class      TP:4729           FN:2172           
 [2018-09-17 21:46:31,787]: neg_class      FP:1479           TN:6896           
-[2018-09-17 21:46:31,793]: accuarcy = 0.7609976433621367   
-[2018-09-17 21:46:31,803]: precision =0.761055829780167   
+[2018-09-17 21:46:31,793]: accuarcy = 0.7609976433621367     
+[2018-09-17 21:46:31,803]: precision =0.761055829780167     
 [2018-09-17 21:46:31,807]: recall =0.7609976433621367  
 [2018-09-17 21:46:31,810]: f1 =0.759427990613314   
 [2018-09-17 21:46:31,823]: roc area = 0.7543329952180844  
