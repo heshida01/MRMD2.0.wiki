@@ -50,22 +50,52 @@ Welcome to the MRMD2.0 wiki!
 [2018-09-17 21:46:17,793]: ['attribute14' 'attribute7' 'attribute19' 'attribute18' 'attribute17'
  'attribute9' 'attribute1' 'attribute10' 'attribute2' 'attribute16'
  'attribute20' 'attribute8' 'attribute13' 'attribute5' 'attribute3'
- 'attribute15' 'attribute4'],length = 17
-[2018-09-17 21:46:17,793]: -----------
-[2018-09-17 21:46:31,786]: ***confusion matrix***
-[2018-09-17 21:46:31,787]:                pos_class      neg_class      
+ 'attribute15' 'attribute4'],length = 17  
+[2018-09-17 21:46:17,793]: -----------   
+[2018-09-17 21:46:31,786]: ***confusion matrix***    
+[2018-09-17 21:46:31,787]:                      pos_class      neg_class        
 [2018-09-17 21:46:31,787]: pos_class      TP:4729           FN:2172           
 [2018-09-17 21:46:31,787]: neg_class      FP:1479           TN:6896           
-[2018-09-17 21:46:31,793]: accuarcy = 0.7609976433621367 
-[2018-09-17 21:46:31,803]: precision =0.761055829780167 
-[2018-09-17 21:46:31,807]: recall =0.7609976433621367
-[2018-09-17 21:46:31,810]: f1 =0.759427990613314 
-[2018-09-17 21:46:31,823]: roc area = 0.7543329952180844
-[2018-09-17 21:46:32,406]: ----------
-[2018-09-17 21:46:32,406]: The content output by the terminal has been saved in the E:\npython\PR_Fsort/Logs/201809172142.log.
-[2018-09-17 21:46:32,406]: accuracy and f1 score have been saved in the accuracy_f1.csv.
-[2018-09-17 21:46:32,406]: reduced dimensional data set has been saved in thedeimensionReduction_dataset.csv.
-[2018-09-17 21:46:32,406]: ---mrmd 2.0 end---
+[2018-09-17 21:46:31,793]: accuarcy = 0.7609976433621367   
+[2018-09-17 21:46:31,803]: precision =0.761055829780167   
+[2018-09-17 21:46:31,807]: recall =0.7609976433621367  
+[2018-09-17 21:46:31,810]: f1 =0.759427990613314   
+[2018-09-17 21:46:31,823]: roc area = 0.7543329952180844  
+[2018-09-17 21:46:32,406]: ----------  
+[2018-09-17 21:46:32,406]: The content output by the terminal has been saved in the  E:\npython\PR_Fsort/Logs/201809172142.log.  
+[2018-09-17 21:46:32,406]: accuracy and f1 score have been saved in the accuracy_f1.csv.  
+[2018-09-17 21:46:32,406]: reduced dimensional data set has been saved in the deimensionReduction_dataset.csv.  
+[2018-09-17 21:46:32,406]: ---mrmd 2.0 end---  
 ***
-程序
-
+# 说明  
+程序首先会根据得分的多少选择特征序列  
+1. 本例中，就按照下列顺序排序  
+[2018-09-17 21:43:20,855]: attribute12 : 0.0685   
+[2018-09-17 21:43:20,855]: attribute14 : 0.0662  
+[2018-09-17 21:43:20,855]: attribute7 : 0.0659  
+[2018-09-17 21:43:20,855]: attribute19 : 0.0616  
+[2018-09-17 21:43:20,856]: attribute18 : 0.0568  
+[2018-09-17 21:43:20,856]: attribute17 : 0.0536  
+[2018-09-17 21:43:20,856]: attribute9 : 0.0524  
+[2018-09-17 21:43:20,856]: attribute1 : 0.0511  
+[2018-09-17 21:43:20,856]: attribute10 : 0.0506  
+[2018-09-17 21:43:20,856]: attribute2 : 0.0499  
+[2018-09-17 21:43:20,856]: attribute16 : 0.0478  
+[2018-09-17 21:43:20,856]: attribute20 : 0.0473  
+[2018-09-17 21:43:20,856]: attribute8 : 0.0467  
+[2018-09-17 21:43:20,856]: attribute13 : 0.0457  
+[2018-09-17 21:43:20,856]: attribute5 : 0.0450  
+[2018-09-17 21:43:20,856]: attribute3 : 0.0444  
+[2018-09-17 21:43:20,856]: attribute15 : 0.0429  
+[2018-09-17 21:43:20,856]: attribute4 : 0.0421  
+[2018-09-17 21:43:20,856]: attribute6 : 0.0319  
+[2018-09-17 21:43:20,856]: attribute11 : 0.0297 
+2. 参数`-s 2 -e 18 -l 3`   
+   `-s 2`的意思是说从第二个特征开始，及attribute14  
+   `-e 18`的意思是说从第18个特征结束，及attribute4  
+   `-l 3`的意思是指每次选择添加3个特征，所以程序便会依次从[attribute14],[attribute14,attribute17,attribute19,attribute18],......,  
+[attribute14,attribute7,attribute19,attribute18,attribute17,attribute9,attribute1,attribute10,attribute2,attribute16,attribute20,attribute8,attribute13,attribute5,attribute3,attribute15,attribute4]寻找最优的。
+3. 其中终端的显示会自动保存到Logs目录里。    
+   精确度和F值保存在了accuracy_f1.csv里。  
+   降维后的数据集则保存在了deimensionReduction_dataset.csv里。  
+   
