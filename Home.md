@@ -1,7 +1,6 @@
 Welcome to the MRMD2.0 wiki!
 ###### 下面以20维的数据集（20.csv）为例，终端输入：
-   `python mrmd2.0.py -i 20.csv -s 2 -e 18 -l 3 -o accuracy_f1.csv -c deimensionReduction_dataset.csv`  
-    程序会从区间**C**[2，18]（及数据集的第一个特征开始到第18个特征结束）
+   `python mrmd2.0.py -i 20.csv -s 2 -e 18 -l 3 -o accuracy_f1.csv -c deimensionReduction_dataset.csv`   
 ###### 终端可能会显示  
 [2018-09-17 21:42:36,056]: ---mrmd 2.0 start----  
 [2018-09-17 21:42:36,058]: ANOVA start...  
