@@ -97,4 +97,19 @@ Welcome to the MRMD2.0 wiki!
 3. 其中终端的显示会自动保存到Logs目录里。    
    精确度和F值保存在了accuracy_f1.csv里。  
    降维后的数据集则保存在了deimensionReduction_dataset.csv里。  
+### 注意： 
+    MRMD2.0中用到的mrmr会随着样本集的维度增高，执行速度会变得很慢。所以程序对mrmr的特征选择做了一定的限制：具体如下：
+这里规定m =mrmr选择的特征数，n = 数据集的特征数。
+        n < 500: n = L    
+        n 属于区间(500,2000)时：m=100  
+        n 属于区间(2000,5000)时：m=80  
+        n 属于区间(5000,7000)时：m=60  
+        n 属于区间(7000,10000)时：m=30  
+        n > 10000 : n = 10  
+如果想自己指定m的数量，如120，可以输入 -m 120。完整命令如下：  
+`python mrmd2.0.py -i 20.csv -s 2 -e 18 -l 3 -e 120 -o accuracy_f1.csv -c deimensionReduction_dataset.csv` 
+
+       
+
+
    
