@@ -98,7 +98,7 @@ Welcome to the MRMD2.0 wiki!
    精确度和F值保存在了accuracy_f1.csv里。  
    降维后的数据集则保存在了deimensionReduction_dataset.csv里。  
 ### 注意： 
-    MRMD2.0中用到的mrmr会随着样本集的维度增高，执行速度会变得很慢。所以程序对mrmr的特征选择做了一定的限制：具体如下：
+    MRMD2.0中用到的mrmr会随着样本集的维度增高，执行速度会变得很慢。所以程序对mrmr的特征选择做了一定的限制：具体如下：  
 这里规定m =mrmr选择的特征数，n = 数据集的特征数。
         n < 500: n = L    
         n 属于区间(500,2000)时：m=100  
